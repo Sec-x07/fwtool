@@ -2,7 +2,8 @@
 # Fw
 Human-Friendly Firewall Manager for Linux (iptables)
 
-`fw` is a command-line tool that simplifies Linux firewall management by translating **human-readable intent** into **safe, deterministic iptables rules**.
+`fw` is a command-line tool that simplifies Linux firewall management by translating **human-readable intent** into **safe, deterministic iptables rules**. 
+Setup process works best with **bash** shell.
 
 Instead of memorizing complex `iptables` syntax, users describe *what they want*, and `fw` handles **validation, safety checks, execution, state tracking, and undo**.
 
